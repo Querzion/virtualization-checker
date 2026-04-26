@@ -31,7 +31,9 @@ Checks your KVM/QEMU/Libvirt/VirtualBox stack, compares installed vs available p
 | Arch | `pacman` | Arch, CachyOS, Manjaro |
 | openSUSE | `zypper` | Tumbleweed |
 
-| Tested On | PikaOS 4
+| Tested On |
+|---|
+| PikaOS 4 |
 
 ---
 
